@@ -1,0 +1,8 @@
+destination,port,process,likely_purpose,appeared_at_step,host_name_seen,notes
+AWS EC2 eu-west-1 (Ireland),3306,Furhat SDK (java) 1693,Database (MySQL) - probably licensing or account data,1. SDK start,ec2-52-210-181-165.eu-west-1.compute.amazonaws.com,Direct MySQL from a desktop app is unusual
+AWS EC2 eu-central-1 (Frankfurt),443,Furhat SDK (java) 1693,Cloud service over HTTPS,1. SDK start,ec2-3-124-249-120.eu-central-1.compute.amazonaws.com,
+Google,443,Furhat SDK (java) 1693,Probably Google Cloud Speech (speech recognition),1. SDK start,yucbfsl-in-f95.1e100.net,SDK loads Google Cloud Speech libraries
+Microsoft range (likely Azure),443,Skill (java) 1930,Probably the LLM the skill uses,3. Skill load,20.59.86.7,Skill writes an LLM log (.jsonl) in the temp folder
+Google,443,Furhat SDK (java) 1693,Probably speech recognition,4. AI Creator,iq-in-f95.1e100.net,Second Google connection
+AWS EC2 eu-central-1 (Frankfurt),443,Furhat SDK (java) 1693,Cloud service over HTTPS (2 connections),4. AI Creator,ec2-3-125-247-244.eu-central-1.compute.amazonaws.com,Different address from step 1
+Microsoft range (likely Azure),443,Skill (java) 1930,Probably the LLM the skill uses,4. AI Creator,20.59.86.7,Second connection to the same address

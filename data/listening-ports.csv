@@ -1,0 +1,10 @@
+port,reachable_from_network,process,pid,bound_to,role,appeared_at_step,macos_service_name,notes
+8080,yes,Furhat SDK (java),1693,* (all interfaces),Web interface,1. SDK start,http-alt,Browser connections arrived here when the web interface opened
+8083,yes,Furhat SDK (java),1693,* (all interfaces),Live connection used by the web interface (WebSocket/API),1. SDK start,us-srv,Browser connected here when the web interface opened
+1932,yes,Furhat SDK (java),1693,* (all interfaces),Skill broker - skills register here,1. SDK start,ctt-broker,The skill connected through the network IP not localhost
+9000,yes,Furhat SDK (java),1693,* (all interfaces),SDK service (role not identified),1. SDK start,cslistener,No traffic seen during the test
+3087,yes,Furhat SDK (java),1693,* (all interfaces),SDK service (role not identified),1. SDK start,redwood-broker,No traffic seen during the test
+30001,no,Furhat SDK (java),1693,localhost,Internal messaging between SDK components,1. SDK start,pago-services1,Dozens of loopback pairs within the same process
+30002,no,Furhat SDK (java),1693,localhost,Internal messaging between SDK components,1. SDK start,pago-services2,Paired with 30001
+7973,yes,Skill: Creator-limited-march (java),1930,* (all interfaces),Skill server and AI Creator interface,3. Skill load,,7 browser connections arrived here when the AI Creator opened
+9001,no,Not identified,,localhost (IPv6 ::1),Something the SDK connects to,4. AI Creator,etlservicemgr,Neither java process listens here; possibly Virtual Furhat or the launcher
